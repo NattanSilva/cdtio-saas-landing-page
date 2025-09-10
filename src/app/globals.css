@@ -20,6 +20,15 @@ html {
   background: url('../assets/background.svg') no-repeat center center;
   background-size: cover;
   color: var(--black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  width: 100%;
+  max-width: 1440px;
 }
 
 main {
@@ -52,4 +61,12 @@ button {
 
 .full {
   width: 100%;
+}
+
+@media screen and (min-width: 960px) {
+  html {
+    background: url('../assets/background-desktop.svg') no-repeat center center;
+    background-size: cover;
+    color: var(--black);
+  }
 }

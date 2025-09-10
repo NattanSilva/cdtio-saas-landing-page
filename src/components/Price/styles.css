@@ -82,3 +82,20 @@
   color: var(--grey);
   font-size: 12px;
 }
+
+@media screen and (min-width: 960px) {
+  .price-container {
+    align-items: center;
+  }
+  .description-container > h4 {
+    font-size: 32px;
+  }
+
+  .description-container > p {
+    font-size: 16px;
+  }
+
+  .plan-container {
+    width: 30%;
+  }
+}

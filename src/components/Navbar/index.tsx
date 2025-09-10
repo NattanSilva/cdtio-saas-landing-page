@@ -20,13 +20,13 @@ export function Navbar() {
 
       <ul>
         <li>
-          <Link href='#'>FuncionLinkmento</Link>
+          <Link href='#'>Funcionamento</Link>
         </li>
         <li>
           <Link href='#'>Preço</Link>
         </li>
         <li>
-          <Link href='#'>Login</Link>
+          <Link className='nav-btn' href='#'>Login</Link>
         </li>
       </ul>
     </nav>

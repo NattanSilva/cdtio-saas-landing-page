@@ -7,3 +7,9 @@
 .transprent {
   background-color: transparent;
 }
+
+@media screen and (min-width: 960px) {
+  .section-container {
+    padding: 60px 3.5%;
+  }
+}

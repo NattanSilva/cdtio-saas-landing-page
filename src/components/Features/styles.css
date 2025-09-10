@@ -8,3 +8,29 @@
   max-width: 100%;
   width: 100%;
 }
+
+.mobile {
+  display: flex;
+}
+
+.desktop {
+  display: none;
+}
+
+@media screen and (min-width: 960px) {
+  .feature-title {
+    font-size: 32px;
+  }
+  
+  .feature-illustration {
+    height: 300px;
+  }
+
+  .mobile {
+    display: none;
+  }
+
+  .desktop {
+    display: flex;
+  }
+}
