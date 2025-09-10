@@ -1,0 +1,84 @@
+.price-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+}
+
+.description-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.description-container > h4 {
+  width: 100%;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+}
+
+.description-container > p {
+  width: 100%;
+  text-align: center;
+  color: var(--grey);
+  font-size: 12px;
+}
+
+.plan-container {
+  width: 100%;
+  border-radius: 16px;
+  border: 0.5px solid var(--light-grey);
+  background-color: var(--white);
+  padding: 24px;
+}
+
+.plan-title {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.plan-description {
+  color: var(--grey);
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+
+.plan-price {
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.plan-price > strong {
+  font-weight: 700;
+}
+
+.plan-features {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.plan-features-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.plan-features-item > img {
+  width: 12px;
+  height: 12px;
+}
+
+.plan-features-item > span {
+  color: var(--grey);
+  font-size: 12px;
+}
