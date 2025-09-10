@@ -1,7 +1,16 @@
+import { BaseSection } from '@/components/BaseSection'
+import { Features } from '@/components/Features'
+import { Price } from '@/components/Price'
+
 export default function Home() {
   return (
     <main>
-      <div>Hello world!</div>
+      <BaseSection transprent={false}>
+        <Features />
+      </BaseSection>
+      <BaseSection transprent={true}>
+        <Price />
+      </BaseSection>
     </main>
-  );
+  )
 }
